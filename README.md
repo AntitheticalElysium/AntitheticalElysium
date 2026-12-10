@@ -1,7 +1,7 @@
 ## 👋 Hi, I'm Arthur Guelennoc
 **AI SWE @ Arista Networks | AI/ML @ EPITA | Ex-Cisco | AWS/Azure Certified**
 
-Current work: Agents & world models + state space architectures (with [**Dreamer4-Mamba-JEPA**](https://github.com/AntitheticalElysium/Dreamer4-Mamba-JEPA) )
+Current work: World models and continual learning for physical AI (with [**Dreamer4-Mamba-JEPA**](https://github.com/AntitheticalElysium/Saccade) )
 
 On-hold: A2A communication, benchmarking RAG methods, SNNs for edge-neural networks, and lots more I need to get back to once the above is finished! 
 
